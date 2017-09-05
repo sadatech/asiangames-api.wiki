@@ -3,7 +3,7 @@
 ******Instalasi Pertama******
   * Clone Repository
 
-      ```- git clone https://github.com/darilshield/asiangames-api.git```
+      ```- git clone https://github.com/sadatech/asiangames-api.git```
 
   * Buat .env file -> (bisa di copy dari 'env.example')
   * Di terminal atau directory repo run :
